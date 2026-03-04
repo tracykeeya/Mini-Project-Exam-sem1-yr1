@@ -1,0 +1,20 @@
+.hero {
+    height: 100vh;
+    background-image: url("../images/photo.png");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.overlay {
+    position: absolute;
+    top: 50%;
+    right: 50px;
+    text-align: right;
+    transform: translateY(-50%);
+    color: white;
+}
+
+nav ul {
+    list-style: n;
+}
